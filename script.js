@@ -1,14 +1,16 @@
 // MOBILE MENU
 
-const menuBtn =
+document.addEventListener("DOMContentLoaded", function(){
+
+const mobileMenu =
 document.querySelector(".mobile-menu");
 
 const navLinks =
 document.querySelector(".nav-links");
 
-if(menuBtn){
+if(mobileMenu && navLinks){
 
-menuBtn.addEventListener("click", () => {
+mobileMenu.addEventListener("click", function(){
 
 navLinks.classList.toggle("active");
 
@@ -16,87 +18,9 @@ navLinks.classList.toggle("active");
 
 }
 
-
-
-// REVIEW FORM
-
-const reviewForm =
-document.getElementById("reviewForm");
-
-if(reviewForm){
-
-reviewForm.addEventListener("submit", function(e){
-
-e.preventDefault();
-
-const name =
-document.getElementById("reviewName").value;
-
-const review =
-document.getElementById("reviewText").value;
-
-const message =
-`New Review
-
-Name: ${name}
-
-Review:
-${review}`;
-
-window.open(
-`https://wa.me/916296530026?text=${encodeURIComponent(message)}`,
-"_blank"
-);
-
 });
 
-}
 
-
-
-// CUSTOM ORDER FORM
-
-const customOrderForm =
-document.getElementById("customOrderForm");
-
-if(customOrderForm){
-
-customOrderForm.addEventListener("submit", function(e){
-
-e.preventDefault();
-
-const name =
-document.getElementById("name").value;
-
-const phone =
-document.getElementById("phone").value;
-
-const product =
-document.getElementById("product").value;
-
-const details =
-document.getElementById("details").value;
-
-const message =
-`Hello ResinBloom!
-
-Custom Order Request
-
-Name: ${name}
-
-Phone: ${phone}
-
-Product: ${product}
-
-Details:
-${details}`;
-
-window.open(
-`https://wa.me/916296530026?text=${encodeURIComponent(message)}`,
-"_blank"
-);
-
-});
 
 // SEARCH PRODUCTS
 

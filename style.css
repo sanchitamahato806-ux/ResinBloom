@@ -247,34 +247,37 @@ footer{
 
 @media(max-width:768px){
 
-    .hero h1{
-        font-size:2.5rem;
-    }
+.mobile-menu{
+display:block;
+font-size:2rem;
+cursor:pointer;
+}
 
-    .nav-links{
-        position:absolute;
-        top:80px;
-        left:0;
-        width:100%;
-        background:white;
-        flex-direction:column;
-        align-items:center;
-        display:none;
-        padding:2rem 0;
-        box-shadow:0 5px 10px rgba(0,0,0,0.08);
-    }
+.nav-links{
+position:absolute;
+top:80px;
+left:0;
+width:100%;
+background:white;
+flex-direction:column;
+align-items:center;
+display:none;
+padding:2rem 0;
+box-shadow:0 5px 10px rgba(0,0,0,0.08);
+z-index:999;
+}
 
-    .nav-links.active{
-        display:flex;
-    }
+.nav-links.active{
+display:flex;
+}
 
-    .mobile-menu{
-        display:block;
-    }
+.hero h1{
+font-size:2.5rem;
+}
 
-    .section-title{
-        font-size:2rem;
-    }
+.section-title{
+font-size:2rem;
+}
 
 }
 .shop-controls{
