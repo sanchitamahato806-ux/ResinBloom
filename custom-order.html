@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Custom Order</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="container">
+
+<nav>
+
+<a href="index.html" class="logo">
+ResinBloom
+</a>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+<li><a href="shop.html">Shop</a></li>
+<li><a href="custom-order.html">Custom Order</a></li>
+<li><a href="reviews.html">Reviews</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+<div class="mobile-menu">
+☰
+</div>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="container" style="padding-top:120px; padding-bottom:80px;">
+
+<h1 class="section-title">
+Custom Order
+</h1>
+
+<p style="text-align:center; margin-bottom:40px;">
+Create your personalized resin product exactly how you want.
+</p>
+
+<form id="customOrderForm">
+
+<input 
+type="text" 
+id="name"
+placeholder="Your Name"
+required>
+
+<input 
+type="tel" 
+id="phone"
+placeholder="WhatsApp Number"
+required>
+
+<select id="product" required>
+
+<option value="">
+Select Product Type
+</option>
+
+<option>
+Resin Jewellery
+</option>
+
+<option>
+Resin Bangles
+</option>
+
+<option>
+Photo Frame
+</option>
+
+<option>
+Custom Keychain
+</option>
+
+<option>
+Serving Tray
+</option>
+
+<option>
+Name Plate
+</option>
+
+</select>
+
+<textarea 
+id="details"
+placeholder="Write your customization details..."
+rows="6"
+required></textarea>
+
+<button type="submit" class="btn">
+Submit Custom Order
+</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<div class="container footer-content">
+
+<div class="footer-box">
+
+<h3>
+ResinBloom
+</h3>
+
+<p>
+Premium handmade resin gifts crafted with love.
+</p>
+
+</div>
+
+<div class="footer-box">
+
+<h3>
+Quick Links
+</h3>
+
+<p><a href="index.html">Home</a></p>
+<p><a href="shop.html">Shop</a></p>
+<p><a href="reviews.html">Reviews</a></p>
+<p><a href="contact.html">Contact</a></p>
+
+</div>
+
+<div class="footer-box">
+
+<h3>
+Contact
+</h3>
+
+<p>
+📱 WhatsApp: +91 6296530026
+</p>
+
+<p>
+📷 Instagram: @yourpage
+</p>
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+
+<p>
+© 2026 ResinBloom
+</p>
+
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+
+<script>
+
+document.getElementById("customOrderForm")
+.addEventListener("submit", function(e){
+
+e.preventDefault();
+
+const name =
+document.getElementById("name").value;
+
+const phone =
+document.getElementById("phone").value;
+
+const product =
+document.getElementById("product").value;
+
+const details =
+document.getElementById("details").value;
+
+const message =
+`Hello ResinBloom! 
+I want a custom order.
+
+Name: ${name}
+
+Phone: ${phone}
+
+Product: ${product}
+
+Customization Details:
+${details}`;
+
+window.open(
+`https://wa.me/916296530026?text=${encodeURIComponent(message)}`,
+"_blank"
+);
+
+});
+
+</script>
+
+</body>
+</html>
